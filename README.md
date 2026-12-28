@@ -54,7 +54,6 @@ java -cp target/classes com.design.patterns.DesignPatternsApplication
 - [Run examples](docs/run-examples.md)
 
 - [User guide](docs/user-guide.md)
-- [Roadmap](docs/roadmap.md)
 - [Contributor standards](docs/contributing-examples.md)
 - [Mermaid UML notation](docs/uml.md)
 
